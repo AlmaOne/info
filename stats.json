@@ -1,0 +1,386 @@
+{
+ "updated": "2027-01-02T12:10:14.866Z",
+ "date": "2027-01-02",
+ "stations": [
+  {
+   "name": "Радио Зорана",
+   "freq": "87.6",
+   "status": "ok",
+   "listeners": 43,
+   "peak": 0,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 54,
+    "at": "2027-01-02T09:00:17.215Z"
+   }
+  },
+  {
+   "name": "Радио Алма Матер",
+   "freq": "88.0",
+   "status": "ok",
+   "listeners": 8,
+   "peak": 46,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 14,
+    "at": "2027-01-02T09:50:38.981Z"
+   }
+  },
+  {
+   "name": "Bulgaria ON AIR",
+   "freq": "88.4",
+   "status": "hidden",
+   "note": "сървърът не показва статистика (HTTP 404)",
+   "dayPeak": null
+  },
+  {
+   "name": "Z-Rock (Viva Rock)",
+   "freq": "89.1",
+   "status": "ok",
+   "listeners": 176,
+   "peak": 783,
+   "streamCount": 2,
+   "note": "",
+   "dayPeak": {
+    "value": 193,
+    "at": "2027-01-02T11:30:16.096Z"
+   }
+  },
+  {
+   "name": "Радио Energy",
+   "freq": "89.5",
+   "status": "ok",
+   "listeners": 1182,
+   "peak": 4935,
+   "streamCount": 7,
+   "note": "",
+   "dayPeak": {
+    "value": 1221,
+    "at": "2027-01-02T11:30:16.096Z"
+   }
+  },
+  {
+   "name": "Радио Класик А",
+   "freq": "90.0",
+   "status": "ok",
+   "listeners": 16,
+   "peak": 45,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 26,
+    "at": "2027-01-02T09:50:38.981Z"
+   }
+  },
+  {
+   "name": "Радио Антена",
+   "freq": "91.0",
+   "status": "hidden",
+   "note": "сървърът не показва статистика (HTTP 403)",
+   "dayPeak": null
+  },
+  {
+   "name": "БГ Радио",
+   "freq": "91.9",
+   "status": "ok",
+   "listeners": 316,
+   "peak": 953,
+   "streamCount": 7,
+   "note": "",
+   "dayPeak": {
+    "value": 357,
+    "at": "2027-01-02T11:10:15.334Z"
+   }
+  },
+  {
+   "name": "Magic",
+   "freq": "92.4",
+   "status": "ok",
+   "listeners": 249,
+   "peak": 1266,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 249,
+    "at": "2027-01-02T12:10:14.866Z"
+   }
+  },
+  {
+   "name": "БНР програма Христо Ботев",
+   "freq": "92.9",
+   "status": "hidden",
+   "note": "БНР стриймва през CDN (HLS) — няма публичен брояч на слушатели",
+   "dayPeak": null
+  },
+  {
+   "name": "Радио Melody",
+   "freq": "93.4",
+   "status": "ok",
+   "listeners": 246,
+   "peak": 1046,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 267,
+    "at": "2027-01-02T10:30:16.297Z"
+   }
+  },
+  {
+   "name": "Радио K2",
+   "freq": "93.9",
+   "status": "ok",
+   "listeners": 13,
+   "peak": 38,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 15,
+    "at": "2027-01-02T07:30:14.026Z"
+   }
+  },
+  {
+   "name": "БНР Радио София",
+   "freq": "94.5",
+   "status": "hidden",
+   "note": "БНР стриймва през CDN (HLS) — няма публичен брояч на слушатели",
+   "dayPeak": null
+  },
+  {
+   "name": "Радио FM+",
+   "freq": "94.9",
+   "status": "ok",
+   "listeners": 308,
+   "peak": 1516,
+   "streamCount": 2,
+   "note": "",
+   "dayPeak": {
+    "value": 332,
+    "at": "2027-01-02T10:00:15.684Z"
+   }
+  },
+  {
+   "name": "Радио Nova News",
+   "freq": "95.7",
+   "status": "ok",
+   "listeners": 47,
+   "peak": 163,
+   "streamCount": 5,
+   "note": "",
+   "dayPeak": {
+    "value": 50,
+    "at": "2027-01-02T09:10:15.448Z"
+   }
+  },
+  {
+   "name": "The Voice",
+   "freq": "96.2",
+   "status": "ok",
+   "listeners": 207,
+   "peak": 629,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 219,
+    "at": "2027-01-02T11:50:14.559Z"
+   }
+  },
+  {
+   "name": "Радио Вероника",
+   "freq": "96.7",
+   "status": "ok",
+   "listeners": 547,
+   "peak": 2354,
+   "streamCount": 7,
+   "note": "",
+   "dayPeak": {
+    "value": 547,
+    "at": "2027-01-02T12:10:14.866Z"
+   }
+  },
+  {
+   "name": "Радио Витоша",
+   "freq": "97.6",
+   "status": "ok",
+   "listeners": 225,
+   "peak": 1008,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 258,
+    "at": "2027-01-02T09:10:15.448Z"
+   }
+  },
+  {
+   "name": "Радио 1 Рок",
+   "freq": "98.3",
+   "status": "ok",
+   "listeners": 278,
+   "peak": 704,
+   "streamCount": 7,
+   "note": "",
+   "dayPeak": {
+    "value": 282,
+    "at": "2027-01-02T11:10:15.334Z"
+   }
+  },
+  {
+   "name": "Радио Веселина",
+   "freq": "99.1",
+   "status": "ok",
+   "listeners": 1025,
+   "peak": 1783,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 1027,
+    "at": "2027-01-02T11:50:14.559Z"
+   }
+  },
+  {
+   "name": "Радио City",
+   "freq": "99.7",
+   "status": "ok",
+   "listeners": 340,
+   "peak": 1369,
+   "streamCount": 7,
+   "note": "",
+   "dayPeak": {
+    "value": 348,
+    "at": "2027-01-02T11:40:14.875Z"
+   }
+  },
+  {
+   "name": "Радио Fresh!",
+   "freq": "100.3",
+   "status": "ok",
+   "listeners": 679,
+   "peak": 2239,
+   "streamCount": 2,
+   "note": "",
+   "dayPeak": {
+    "value": 736,
+    "at": "2027-01-02T10:50:13.249Z"
+   }
+  },
+  {
+   "name": "bTV Радио",
+   "freq": "101.1",
+   "status": "ok",
+   "listeners": 99,
+   "peak": 946,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 145,
+    "at": "2027-01-02T10:50:13.249Z"
+   }
+  },
+  {
+   "name": "Радио Nova",
+   "freq": "101.7",
+   "status": "ok",
+   "listeners": 247,
+   "peak": 657,
+   "streamCount": 7,
+   "note": "",
+   "dayPeak": {
+    "value": 258,
+    "at": "2027-01-02T09:50:38.981Z"
+   }
+  },
+  {
+   "name": "БНР програма Хоризонт",
+   "freq": "103.0",
+   "status": "hidden",
+   "note": "БНР стриймва през CDN (HLS) — няма публичен брояч на слушатели",
+   "dayPeak": null
+  },
+  {
+   "name": "Радио Фокус (София)",
+   "freq": "103.6",
+   "status": "hidden",
+   "note": "сървърът не показва статистика (HTTP 403)",
+   "dayPeak": null
+  },
+  {
+   "name": "Jazz FM Радио",
+   "freq": "104.0",
+   "status": "ok",
+   "listeners": 120,
+   "peak": 323,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 153,
+    "at": "2027-01-02T09:10:15.448Z"
+   }
+  },
+  {
+   "name": "Дарик Радио",
+   "freq": "105.0",
+   "status": "ok",
+   "listeners": 308,
+   "peak": 1253,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 343,
+    "at": "2027-01-02T09:10:15.448Z"
+   }
+  },
+  {
+   "name": "Euronews България",
+   "freq": "105.6",
+   "status": "ok",
+   "listeners": 9,
+   "peak": 26,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 12,
+    "at": "2027-01-02T11:10:15.334Z"
+   }
+  },
+  {
+   "name": "Радио 1",
+   "freq": "106.0",
+   "status": "ok",
+   "listeners": 714,
+   "peak": 1947,
+   "streamCount": 7,
+   "note": "",
+   "dayPeak": {
+    "value": 725,
+    "at": "2027-01-02T11:40:14.875Z"
+   }
+  },
+  {
+   "name": "Радио N-Joy",
+   "freq": "106.9",
+   "status": "ok",
+   "listeners": 476,
+   "peak": 2216,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 505,
+    "at": "2027-01-02T09:50:38.981Z"
+   }
+  },
+  {
+   "name": "Радио Ultra",
+   "freq": "107.9",
+   "status": "ok",
+   "listeners": 34,
+   "peak": 82,
+   "streamCount": 1,
+   "note": "",
+   "dayPeak": {
+    "value": 34,
+    "at": "2027-01-02T11:20:13.367Z"
+   }
+  }
+ ]
+}
